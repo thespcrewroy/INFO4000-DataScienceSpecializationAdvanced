@@ -3,7 +3,7 @@ from time import time
 import streamlit as st
 
 """Create a title for the Streamlit app."""
-st.title("Comprehensive Streamlit Form")
+st.title(b"Comprehensive Streamlit Form")
 
 """Create a form in Streamlit to collect user information."""
 with st.form("my_form"):
