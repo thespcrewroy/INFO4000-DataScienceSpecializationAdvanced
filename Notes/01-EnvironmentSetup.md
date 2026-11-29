@@ -1,7 +1,7 @@
 # Setting Up the Python Environment with uv
 
 <p align="left">
-  <img src="https://github.com/thespcrewroy/INFO4000-DataScienceSpecializationAdvanced/blob/main/Notes/assets/0-1.jpg"/>
+  <img src="https://github.com/thespcrewroy/INFO4000-DataScienceSpecializationAdvanced/blob/main/Notes/assets/0-1.png"/>
 </p>
 
 > **Note 1:** This document shows file and directory paths for a Unix operating system. If you are using Windows, change them to Windows style paths (for example, `C:\path\to\assignment-folder`).
