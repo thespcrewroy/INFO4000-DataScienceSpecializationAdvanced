@@ -1,6 +1,8 @@
 # Setting Up the Python Environment with uv
 
-Based on the course's uv migration guide (August 2026). Works on Windows, macOS, and Linux.
+<p align="left">
+  <img src="https://github.com/thespcrewroy/INFO4000-DataScienceSpecializationAdvanced/blob/main/Notes/assets/0-1.jpg"/>
+</p>
 
 > **Note 1:** This document shows file and directory paths for a Unix operating system. If you are using Windows, change them to Windows style paths (for example, `C:\path\to\assignment-folder`).
 
