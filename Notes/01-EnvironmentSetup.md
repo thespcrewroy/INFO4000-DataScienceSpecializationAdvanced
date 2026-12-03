@@ -126,7 +126,7 @@ uv run jupyter lab
 ```
 
 > [!NOTE]\
-> If Jupyter asks for a kernel, select the `.venv` Python kernel.
+> Select the `.venv` Python kernel if Jupyter asks for a kernel.
 
 ### Launch VS Code
 
