@@ -9,9 +9,6 @@
 > **Note 2:** On Windows, use PowerShell, not Command Prompt. The uv installer and the commands below are written for PowerShell.
 
 ## Why uv?
-
-uv is a fast Python package and environment manager that replaces Conda for this course. It handles Python installation, virtual environments, and dependency locking automatically.
-
 - **Fast:** installs packages and resolves dependencies in seconds, 10x to 100x faster than Conda
 - **Automatic Python version management:** downloads and runs the exact Python version a project needs, with no manual paths
 - **Exact reproducibility:** every project has a universal lockfile (`uv.lock`), so code runs the same on every operating system
