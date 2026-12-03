@@ -165,24 +165,6 @@ uv run streamlit run app.py
 > [!IMPORTANT]\
 > Don't commit `.venv` (uv rebuilds it with `uv sync`), and don't edit `uv.lock` by hand.
 
-
-## Troubleshooting & FAQ
-
-**Do I need to install Python first?**\
-No. uv downloads and manages the exact Python version the project needs the first time you run `uv sync` or `uv run`.
-
-**`command not found` when running a package's command (like `streamlit`)?**\
-The package is installed inside `.venv`, but your shell isn't using that environment. Put `uv run` in front of the command, such as `uv run streamlit run app.py`. Or, activate the environment first with `source .venv/bin/activate` or `.venv\Scripts\activate`.
-
-**`uv: command not found` right after installing?**\
-Close and reopen your terminal so it picks up the new install.
-
-**VS Code isn't picking up my packages.**\
-Press `Ctrl+Shift+P`, choose **Python: Select Interpreter**, and select the interpreter inside your project's `.venv` folder.
-
-**How do I update uv?**\
-Run `uv self update`. Run `brew upgrade uv` if you installed with Homebrew instead.
-
 ## More Help
 
 - uv documentation: https://docs.astral.sh/uv/
