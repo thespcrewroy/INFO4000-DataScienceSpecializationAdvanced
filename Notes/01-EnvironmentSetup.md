@@ -44,13 +44,13 @@ conda env list
 
 ## Step 2: Install uv
 
-### macOS / Linux
+### Linux
 
 ```bash
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-Or, on macOS with Homebrew:
+### macOS
 
 ```bash
 brew install uv
