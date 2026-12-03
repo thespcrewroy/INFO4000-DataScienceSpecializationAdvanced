@@ -16,8 +16,6 @@
 
 ## Step 1: Remove Existing Conda Environments (Optional)
 
-If you set up a Conda environment for this course before, you can remove it to free up disk space.
-
 1. Deactivate any running Conda environment:
 
 ```bash
