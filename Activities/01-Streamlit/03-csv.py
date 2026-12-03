@@ -4,10 +4,10 @@ import streamlit as st
 import pandas as pd
 from pathlib import Path
 
-"""Create a title for the Streamlit app."""
+# Create a title for the Streamlit app
 st.title("CSV Data Visualization")
 
-"""Read a CSV file and display its contents in a Streamlit app."""
+# Read a CSV file and display its contents in a Streamlit app
 report_path = Path(__file__).parent / "report.csv" # get the path of the csv file
 data = pd.read_csv(report_path) # read csv file using pandas
 st.write(data) # write csv data to streamlit
