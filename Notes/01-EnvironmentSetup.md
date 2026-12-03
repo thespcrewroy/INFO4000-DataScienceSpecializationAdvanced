@@ -166,7 +166,7 @@ uv run streamlit run app.py
 > Don't commit `.venv` (uv rebuilds it with `uv sync`)
 
 > [!IMPORTANT]\
-> Don't edit `uv.lock` by hand.
+> Don't edit `uv.lock` by hand
 
 ## More Help
 
