@@ -163,7 +163,10 @@ uv run streamlit run app.py
 > Commit `pyproject.toml` and `uv.lock` to Git so others get the same environment
 
 > [!IMPORTANT]\
-> Don't commit `.venv` (uv rebuilds it with `uv sync`), and don't edit `uv.lock` by hand.
+> Don't commit `.venv` (uv rebuilds it with `uv sync`)
+
+> [!IMPORTANT]\
+> Don't edit `uv.lock` by hand.
 
 ## More Help
 
