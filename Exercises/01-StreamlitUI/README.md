@@ -1,7 +1,5 @@
 # Exercise 1: Streamlit User Interface
 
-**INFO 4000 · Swapnil Roy**
-
 ![Streamlit UI app after a completed run, showing input controls, a personalized greeting, a random line chart, and an uploaded image preview.](Demo.jpg)
 
 *Application preview: the Summary tab after clicking Run.*
