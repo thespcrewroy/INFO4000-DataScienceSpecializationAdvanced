@@ -1,0 +1,20 @@
+[project]
+name = "info4000-streamlit-ui"
+version = "0.1.0"
+description = "A Streamlit UI assignment using uv"
+authors = [
+    { name = "Swapnil Roy", email = "68826225+thespcrewroy@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.2",
+    "pandas>=3.0.5",
+    "streamlit>=1.62.0",
+]
+
+[project.scripts]
+info4000-streamlit-ui = "info4000_streamlit_ui:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
