@@ -10,9 +10,7 @@ Build a Streamlit interface with the following components:
 - Two columns: **Inputs** on the left and **Outputs** on the right.
 - Inputs for a name, a number **N** (how many points to generate), an optional
   image upload, and a **Run** button.
-- A results container on the right that displays a greeting if a name is
-  provided, a simple chart with **N** random points, and the uploaded image
-  preview, if any.
+- A results container on the right that displays a greeting, a simple chart with **N** random points, and the uploaded image
 - An **Instructions** expander on the left.
 - Tabs on the right, such as **Summary** and **Details**.
 
