@@ -1,6 +1,6 @@
 # Exercise 1: Streamlit User Interface
 
-![Streamlit UI app showing the inputs, personalized greeting, generated chart, and uploaded image preview.](Demo.jpg)
+![Streamlit UI app after a completed run, showing input controls, a personalized greeting, a random line chart, and an uploaded image preview.](Demo.jpg)
 
 ## Instructions
 
