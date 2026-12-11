@@ -22,6 +22,7 @@ if show_image:
 else: # if the user selects to hide the image
     chart_container = st.container() # just show the chart container
 
+# Display the chart in the chart container
 with chart_container:
     st.subheader("Welcome!")
     st.write("Generate a sample chart and adjust it with the sidebar options.")
